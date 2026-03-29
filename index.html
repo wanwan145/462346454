@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>中国海军征兵 - 逐梦深蓝，卫我海疆</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0a2f5a;  /* 深海军蓝背景 */
+            font-family: 'Segoe UI', 'Roboto', 'Noto Sans', system-ui, -apple-system, '微软雅黑', sans-serif;
+            line-height: 1.5;
+            color: #eef4ff;
+            padding: 20px;
+        }
+
+        /* 主容器：纯文字卡片风格，无图片 */
+        .container {
+            max-width: 880px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(0px); /* 纯色无图 */
+            border-radius: 28px;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.4);
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        /* 纯装饰性头部 - 只用文字和符号 */
+        .header {
+            background: #01203b;
+            padding: 2rem 2rem 1.5rem 2rem;
+            text-align: center;
+            border-bottom: 3px solid #f0c45a;
+        }
+
+        .header h1 {
+            font-size: 2.2rem;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            text-shadow: 0 2px 3px rgba(0,0,0,0.3);
+        }
+
+        .header h1 span {
+            color: #f9d56e;
+        }
+
+        .subhead {
+            font-size: 1.1rem;
+            border-top: 1px dashed #2c6e9e;
+            display: inline-block;
+            padding-top: 0.6rem;
+            margin-top: 0.6rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        /* 内容区 */
+        .content {
+            padding: 2rem 2rem 2rem 2rem;
+        }
+
+        /* 章节卡片 */
+        .section {
+            margin-bottom: 2rem;
+            background: rgba(10, 30, 50, 0.6);
+            border-left: 5px solid #f0c45a;
+            padding: 1.2rem 1.5rem;
+            border-radius: 16px;
+            transition: all 0.2s;
+        }
+
+        .section h2 {
+            font-size: 1.6rem;
+            margin-bottom: 0.8rem;
+            color: #f9d56e;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section h2 i {
+            font-style: normal;
+            font-weight: normal;
+            font-size: 1.6rem;
+        }
+
+        .section p, .section li {
+            font-size: 1rem;
+            margin-bottom: 0.6rem;
+            color: #f0f6ff;
+        }
+
+        .section ul, .section ol {
+            padding-left: 1.6rem;
+            margin: 0.6rem 0;
+        }
+
+        .section li {
+            margin-bottom: 0.4rem;
+        }
+
+        .highlight {
+            background: #f9d56e20;
+            border-left: 3px solid #f9d56e;
+            padding: 0.8rem 1rem;
+            border-radius: 12px;
+            margin-top: 1rem;
+            font-weight: 500;
+        }
+
+        .btn-area {
+            text-align: center;
+            margin: 2rem 0 1rem 0;
+        }
+
+        /* 纯文字按钮，无图片 */
+        .text-btn {
+            display: inline-block;
+            background: #f0c45a;
+            color: #011c2f;
+            padding: 0.9rem 2rem;
+            border-radius: 60px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-decoration: none;
+            transition: 0.2s;
+            letter-spacing: 1px;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .text-btn:hover {
+            background: #ffda7c;
+            transform: scale(1.02);
+            color: #000;
+        }
+
+        .footer {
+            background: #01172b;
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.85rem;
+            border-top: 1px solid #2c6e9e;
+            color: #bbd4f0;
+        }
+
+        .footer a {
+            color: #f9d56e;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #5f9bc2, transparent);
+            margin: 1rem 0;
+        }
+
+        /* 波浪装饰纯文字符号 */
+        .wave {
+            text-align: center;
+            font-size: 1.2rem;
+            letter-spacing: 6px;
+            color: #5f9bc2;
+            margin: 0.5rem 0;
+        }
+
+        /* 响应式 */
+        @media (max-width: 640px) {
+            .container {
+                margin: 0;
+            }
+            .content {
+                padding: 1.2rem;
+            }
+            .header h1 {
+                font-size: 1.6rem;
+            }
+            .section h2 {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>🇨🇳 中国海军 <span>· 征兵令</span> 🇨🇳</h1>
+        <div class="subhead">✦ 驰骋万里海疆 守护祖国深蓝 ✦</div>
+        <div class="wave">~~~~ ~~~~ ~~~~ ~~~~</div>
+    </div>
+
+    <div class="content">
+        <!-- 海军使命与简介 -->
+        <div class="section">
+            <h2>⚓ 向海图强 · 逐梦深蓝</h2>
+            <p>中国海军是维护国家主权、安全和发展利益的海上钢铁长城。从亚丁湾护航到远海训练，从航母编队到两栖攻击舰，人民海军正加速走向深蓝。加入海军，你将登上威武战舰，守卫祖国300万平方公里蓝色国土，在惊涛骇浪中锻造无悔青春！</p>
+            <div class="highlight">🎖️ “听党指挥、能打胜仗、作风优良”——强军目标召唤热血青年！</div>
+        </div>
+
+        <!-- 征集对象与基本条件 -->
+        <div class="section">
+            <h2>📌 征集对象</h2>
+            <ul>
+                <li><strong>男青年</strong>：高中（含中专、职高、技校）毕业及以上文化程度，以大学生为重点征集对象，优先批准理工类及备战打仗所需技能人才入伍。年满18至22周岁（普通高等学校本专科毕业生放宽至24周岁，研究生毕业生及在校生放宽至26周岁）。</li>
+                <li><strong>女青年</strong>：普通高中应届毕业生、普通高等学校和科研机构全日制应届毕业生及在校生，年满18至22周岁（全日制研究生应届毕业生及在校生放宽至26周岁）。</li>
+                <li><strong>直招军士</strong>：符合条件的专业对口大学毕业生可直接选为军士，享受优厚待遇。</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>📏 基本身体条件</h2>
+            <ul>
+                <li><strong>身高</strong>：男性160cm以上，女性158cm以上。潜艇、水面舰艇等专业需符合额外标准。</li>
+                <li><strong>体重</strong>：男性17.5≤BMI<30，女性17≤BMI<24，且空腹血糖正常。（BMI=体重kg/身高m²）</li>
+                <li><strong>视力</strong>：任何一眼裸眼视力不低于4.5；若进行激光手术，术后半年以上且无并发症，任何一眼矫正视力不低于4.8。海勤人员需满足更高要求。</li>
+                <li><strong>其他</strong>：无传染性疾病、精神类疾病，无重大手术史，符合《应征公民体格检查标准》及海军补充标准。</li>
+            </ul>
+            <p>💪 强健体魄是驰骋海洋的基石，火热军营将助你淬炼成钢！</p>
+        </div>
+
+        <div class="section">
+            <h2>📜 政治条件</h2>
+            <p>热爱中国共产党，热爱社会主义祖国，热爱人民军队，遵纪守法，品德优良，志愿为保卫祖国、保卫人民和平劳动而英勇奋斗。本人及主要家庭成员无违法犯罪记录，政治考核符合《军队征集和招录人员政治考核规定》。</p>
+        </div>
+
+        <div class="section">
+            <h2>🎖️ 海军特别优待与成才路径</h2>
+            <ul>
+                <li><strong>学业优待</strong>：大学生入伍享受学费补偿代偿（本专科生最高16000元/年，研究生最高20000元/年）；退役后复学可转专业，考研初试加10分，荣立二等功及以上免初试攻读研究生；高职（专科）学生退役后可免试入读普通本科或成人本科。</li>
+                <li><strong>经济待遇</strong>：两年义务兵津贴、退役金、家庭优待金、一次性奖励金等综合收入可观（各地标准叠加，以实际为准）；服役期间享受免费医疗、军人保险、探亲路费等。</li>
+                <li><strong>发展前景</strong>：选改军士、考取军校、提干成为军官，长期留队。海军技术岗位众多，舰艇、潜艇、岸防、航空兵、陆战队等多元方向，掌握高精尖专业技能。</li>
+                <li><strong>退役保障</strong>：符合条件由政府安排工作，逐月领取退役金，或享受免费职业技能培训、创业免税、公务员事业单位定向招录等优待政策。</li>
+            </ul>
+            <div class="highlight">🌟 携笔从戎，逐浪深蓝！海军需要你的智慧和热血！</div>
+        </div>
+
+        <div class="section">
+            <h2>📅 报名时间与方式</h2>
+            <p><strong>上半年应征报名</strong>：2025年12月1日 至 2026年2月10日24时（具体以全国征兵网公告为准）<br>
+            <strong>下半年应征报名</strong>：2026年6月1日 至 2026年8月10日24时<br>
+            🚩 <strong>报名唯一官方渠道</strong>：登录<strong>全国征兵网</strong>（https://www.gfbzb.gov.cn）进行网上报名，也可前往户籍所在地或高校武装部咨询。海军为特种兵种，网上报名时选择“海军”作为意向军种，并配合后续体检、政治考核、役前教育。</p>
+            <p>📞 各地征兵办公室咨询热线可通过全国征兵网查询，欢迎致电了解海军专项政策。</p>
+        </div>
+
+        <!-- 海军特色召唤 -->
+        <div class="section">
+            <h2>🌊 海军召唤 · 青春宣言</h2>
+            <p>你是否梦想过驾驭万吨巨舰，劈波斩浪？你是否向往着驾机掠过海天，护卫岛礁？你是否渴望加入“蛟龙突击队”，成为陆上猛虎、海上蛟龙？中国海军五大兵种——潜艇、水面舰艇、航空兵、陆战队、岸防部队，总有一方天地让你热血沸腾！</p>
+            <p>在这里，你将收获一生战友，铸就钢铁意志，看遍大洋壮美，书写保家卫国的荣光。祖国把海疆交给你，你把青春交给祖国！</p>
+            <div class="wave">~*~ 浪花白，海军蓝，一生骄傲是参军 ~*~</div>
+        </div>
+
+        <!-- 模拟报名引导 -->
+        <div class="btn-area">
+            <a href="https://www.gfbzb.gov.cn" target="_blank" rel="noopener noreferrer" class="text-btn">✍ 立即登录全国征兵网报名 ✍</a>
+            <p style="margin-top: 12px; font-size: 0.85rem;">（点击跳转官方报名通道 · 海军期待你的加入）</p>
+        </div>
+
+        <hr>
+        <div style="text-align: center; font-size: 0.85rem; margin: 1rem 0 0.5rem;">
+            📢 廉洁征兵监督举报方式详见当地兵役机关公示 | 参军报国 无上光荣
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>🇨🇳 人民海军忠于党 舰行万里不迷航 🇨🇳</p>
+        <p>本页面为纯文字公益宣传，无任何图片，详细政策请以全国征兵网及当地征兵办公室发布为准。<br>
+        热血青年，祖国在召唤！中国海军欢迎你！</p>
+        <p>© 2026 中国海军征兵办公室 宣 | 强军梦 青春梦</p>
+    </div>
+</div>
+</body>
+</html>
